@@ -299,7 +299,7 @@ erDiagram
 **Archita Ravlani**
 - B.Tech CSE — 5th Semester
 - Full Stack Developer (MERN)
-- GitHub: [@amirsohail121](https://github.com/architaravlani)
+- GitHub: [@architaravlani](https://github.com/architaravlani)
 
 ---
 
