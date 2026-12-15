@@ -296,10 +296,10 @@ erDiagram
 
 ## 👨‍💻 Author
 
-**Amir Sohail**
-- B.Tech CSE — 7th Semester
+**Archita Ravlani**
+- B.Tech CSE — 5th Semester
 - Full Stack Developer (MERN)
-- GitHub: [@amirsohail121](https://github.com/amirsohail121)
+- GitHub: [@amirsohail121](https://github.com/architaravlani)
 
 ---
 
